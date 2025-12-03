@@ -150,9 +150,9 @@ El diseño incluye:
 
 ## 👨‍💻 Autor
 
-Jimenez Delgado Leonardo Sebastian - 22211587
-Félix Rodríguez Esaul - 23211956
-Novelo Astorga Kain Alejandro - 22211623
-Ruvalcaba Fernández Alberto Carlos - 22211653
-Luis Felipe Garcia Plascencia - 24210766
-Navarro Jimenez Angel Ivan - 23210636
+- Jimenez Delgado Leonardo Sebastian - 22211587
+- Félix Rodríguez Esaul - 23211956
+- Novelo Astorga Kain Alejandro - 22211623
+- Ruvalcaba Fernández Alberto Carlos - 22211653
+- Luis Felipe Garcia Plascencia - 24210766
+- Navarro Jimenez Angel Ivan - 23210636
